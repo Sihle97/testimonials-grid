@@ -12,6 +12,10 @@
     --black: hsl(0, 0%, 7%);
 }
 
+main {
+    background-color: var(--grey-100);
+}
+
 .testimonial-card {
     border: 2px solid;
     border-radius: 0.5rem;
@@ -47,6 +51,24 @@ img {
     margin-right: 1rem;
 }
 
-clifford {
-    border-top-color: var(--cyan);
+.clifford {
+    background-color: var(--purple-500);
+    color: var(--white);
+}
+
+.walters {
+    background-color: var(--grey-500);
+    color: var(--white);
+}
+
+.white-card {
+    background-color: var(--white);
+    color: var(--grey-500);
+
+    border-color: var(--white);
+}
+
+.abrams {
+    background-color: var(--dark-blue);
+    color: var(--white);
 }
