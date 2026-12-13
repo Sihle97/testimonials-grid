@@ -54,11 +54,15 @@ img {
 .clifford {
     background-color: var(--purple-500);
     color: var(--white);
+
+    border-color: var(--purple-500);
 }
 
 .walters {
     background-color: var(--grey-500);
     color: var(--white);
+
+    border-color: var(--grey-500);
 }
 
 .white-card {
@@ -71,6 +75,8 @@ img {
 .abrams {
     background-color: var(--dark-blue);
     color: var(--white);
+
+    border-color: var(--dark-blue);
 }
 
 @media (min-width: 700px) {
