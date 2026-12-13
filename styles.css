@@ -16,6 +16,12 @@ body {
     background-color: var(--grey-100);
 }
 
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
 .testimonial-card {
     border: 2px solid;
     border-radius: 0.5rem;
