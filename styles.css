@@ -103,7 +103,7 @@ img {
     border-color: var(--dark-blue);
 }
 
-@media (min-width: 700px) {
+@media (min-width: 1320px) {
 
     main {
         display: grid;
